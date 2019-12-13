@@ -75,7 +75,7 @@ at these speeds and screen coverage, the visual quality is improved exceptionall
 <h3>Photos and videos:</h3>
 
 
-<iframe src="https://drive.google.com/file/d/1DppTLgQhw03kgrGo24qwz0DJjcdtT08V/preview" width="640" height="480"></iframe>
+<video src="ant_interaction_1.mp4" width="320" height="200" controls preload></video>
 
 
 
