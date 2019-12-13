@@ -4,4 +4,4 @@ About
 
 Test
 
-<div style="color:red"> full html?</div>
+<div style="color:red"><b>html?</b></div>
