@@ -75,11 +75,11 @@ at these speeds and screen coverage, the visual quality is improved exceptionall
 <h3>Photos and videos:</h3>
 
 
-<video src="ant_interaction_1.mp4" width="320" height="200" controls preload></video>
+[Video 1](https://drive.google.com/file/d/1DppTLgQhw03kgrGo24qwz0DJjcdtT08V/view?usp=sharing)
 
+[Video 2](https://drive.google.com/file/d/1_fd-mfUGPrOP_c1g9VJcIDqVwHjDkOo3/view?usp=sharing)
 
-
-
+[Video 3](https://drive.google.com/file/d/18bosxAxk_2cAi0QVV1srU13yVshRPUmT/view?usp=sharing)
 ![state map](https://raw.githubusercontent.com/kevanpigott/AntFarmFPGA/master/state%20map.jpg)
 
 ![block](https://raw.githubusercontent.com/kevanpigott/AntFarmFPGA/master/block%20diagram.PNG)
