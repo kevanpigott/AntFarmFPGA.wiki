@@ -76,7 +76,7 @@ at these speeds and screen coverage, the visual quality is improved exceptionall
 
 
 
-<h3>Photos and videos:</h3>
+
 
 
 
